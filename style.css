@@ -1,0 +1,42 @@
+*{
+    font-family: 'Times New Roman', Times, serif;
+}
+div{
+    background-color: black;
+      width: 250px;
+      height: 800px;
+      border-radius: 40px;
+      padding: 25px;
+      align-items: center;
+      
+}
+#red{
+    height: 200px;
+    width: 200px;
+    background-color: red;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 200px;
+    color:white ;
+    margin: 10px
+}
+#yellow{
+    height: 200px;
+    width: 200px;
+    background-color:yellow;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 200px;
+    color:white ;
+    margin: 10px
+}
+#green{
+    height: 200px;
+    width: 200px;
+    background-color: green;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 200px;
+    color:white ;
+    margin: 10px
+}
